@@ -171,3 +171,127 @@ mv notes-copy.txt backup.txt
 Bu örnekte `notes-copy.txt` dosyasının adını `backup.txt` olarak değiştirdim.
 
 `mv` komutu farklı dizinler arasında dosya taşımak için de kullanılabilir.
+
+---
+
+## 9. cat
+
+`cat` komutu bir dosyanın içeriğini terminal üzerinde görüntülemek için kullanılabilir.
+
+### Kullandığım Komut
+
+```bash
+cat notes.txt
+```
+
+### Terminal Çıktısı
+
+![cat komutu çıktısı](images/cat.png)
+
+### Açıklama
+
+Bu örnekte `notes.txt` dosyasının içeriğini terminal üzerinde görüntüledim.
+
+`cat`, özellikle küçük metin dosyalarının içeriğini hızlı şekilde incelemek için kullanılabilir.
+
+---
+
+## 10. head
+
+`head` komutu bir dosyanın başlangıç kısmını görüntülemek için kullanılır.
+
+### Kullandığım Komut
+
+```bash
+head -n 3 notes.txt
+```
+
+### Terminal Çıktısı
+
+![head komutu çıktısı](images/head.png)
+
+### Açıklama
+
+Bu komut ile `notes.txt` dosyasının ilk 3 satırını görüntüledim.
+
+`-n 3` parametresi kaç satır görmek istediğimizi belirtir.
+
+---
+
+## 11. tail
+
+`tail` komutu bir dosyanın son kısmını görüntülemek için kullanılır.
+
+### Kullandığım Komut
+
+```bash
+tail -n 3 notes.txt
+```
+
+### Terminal Çıktısı
+
+![tail komutu çıktısı](images/tail.png)
+
+### Açıklama
+
+Bu komut ile dosyanın son 3 satırını görüntüledim.
+
+`tail` komutu özellikle sürekli güncellenen log dosyalarının son kayıtlarını incelemek için kullanışlıdır.
+
+---
+
+## 12. grep
+
+`grep` komutu bir dosya veya metin içerisinde belirli bir kelime ya da deseni aramak için kullanılır.
+
+### Kullandığım Komut
+
+```bash
+grep "ls" notes.txt
+```
+
+### Terminal Çıktısı
+
+![grep komutu çıktısı](images/grep.png)
+
+### Açıklama
+
+Bu örnekte `notes.txt` dosyası içerisinde `ls` ifadesinin geçtiği satırı aradım.
+
+`grep`, Linux üzerinde log analizi ve metin filtreleme işlemlerinde sık kullanılan araçlardan biridir.
+
+### Siber Güvenlikte Kullanımı
+
+`grep`, büyük log dosyaları içerisinden belirli olayları veya hata mesajlarını bulmak için kullanılabilir.
+
+Örneğin:
+
+```bash
+grep "Failed" logfile.txt
+```
+
+komutu içerisinde `Failed` geçen satırları görüntüler.
+
+---
+
+## 13. rm
+
+`rm` komutu dosyaları silmek için kullanılır.
+
+### Kullandığım Komut
+
+```bash
+rm delete-me.txt
+```
+
+### Terminal Çıktısı
+
+![rm komutu çıktısı](images/rm.png)
+
+### Açıklama
+
+Önce `delete-me.txt` isimli geçici bir dosya oluşturdum.
+
+Daha sonra `rm` komutu ile bu dosyayı sildim ve `ls` komutu ile dosyanın artık bulunmadığını kontrol ettim.
+
+`rm` komutu dosyaları kalıcı olarak silebildiği için dikkatli kullanılmalıdır.
