@@ -295,3 +295,73 @@ rm delete-me.txt
 Daha sonra `rm` komutu ile bu dosyayı sildim ve `ls` komutu ile dosyanın artık bulunmadığını kontrol ettim.
 
 `rm` komutu dosyaları kalıcı olarak silebildiği için dikkatli kullanılmalıdır.
+
+## echo
+
+`echo` komutu terminal ekranına metin yazdırmak veya bir çıktıyı dosyaya yönlendirmek için kullanılır.
+
+### Kullandığım Komut
+
+```bash
+echo "Linux ogreniyorum."
+```
+
+### Terminal Çıktısı
+
+![echo komutu çıktısı](images/echo-command.png)
+
+### Açıklama
+
+Bu örnekte `echo` komutunu kullanarak terminal ekranına bir metin yazdırdım.
+
+`echo`, komut çıktılarının veya belirli metinlerin ekrana yazdırılmasında kullanılabilir. Ayrıca çıktı yönlendirme operatörleriyle birlikte kullanılarak dosyalara veri yazmak için de kullanılabilir.
+
+### `>` ile Dosyaya Yazma
+
+```bash
+echo "Yeni satir" > echo-test.txt
+```
+
+`>` operatörü komutun çıktısını belirtilen dosyaya yönlendirir. Eğer dosya daha önce içerik barındırıyorsa mevcut içeriğin üzerine yazılır.
+
+Örneğin:
+
+```bash
+cat echo-test.txt
+```
+
+çıktısı:
+
+```text
+Yeni satir
+```
+
+olur.
+
+### `>>` ile Dosyanın Sonuna Ekleme
+
+```bash
+echo "Ikinci satir" >> echo-test.txt
+echo "Ucuncu satir" >> echo-test.txt
+```
+
+`>>` operatörü mevcut dosya içeriğini silmeden yeni çıktıyı dosyanın sonuna ekler.
+
+Dosyayı kontrol etmek için:
+
+```bash
+cat echo-test.txt
+```
+
+kullandım.
+
+### Terminal Çıktısı
+
+![echo yönlendirme örneği](images/echo-redirection.png)
+
+### `>` ve `>>` Arasındaki Fark
+
+- `>` mevcut dosya içeriğinin üzerine yazar.
+- `>>` mevcut içeriği korur ve yeni veriyi dosyanın sonuna ekler.
+
+Bu yönlendirme operatörleri Linux'ta komut çıktılarını dosyalara kaydetmek ve log benzeri metin dosyaları oluşturmak için sıkça kullanılabilir.
